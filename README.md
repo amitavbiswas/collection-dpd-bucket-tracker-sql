@@ -32,6 +32,20 @@ For 5 December in the screenshots: 785,707 + 359,162.88 + 155,175 + 0 + 0 + 256,
 
 ## How it works
 
+```mermaid
+flowchart TD
+    A[Invoices] --> C[Due date and amount<br/>steps 0 to 1]
+    B[Payments] --> D[Payment day, principal, late fee, extra<br/>steps 2 to 4]
+    C --> D
+    C --> E[Early, on time or missed<br/>steps 5 to 7]
+    D --> E
+    E --> F[Days late for each payment<br/>steps 8 to 11]
+    F --> G[Totals by due date and cash day<br/>steps 12 to 14]
+    G --> H[Running overdue balance<br/>steps 15 to 21]
+    G --> I[One row per day<br/>step 22]
+    H --> I
+```
+
 | Steps | What they do |
 |---|---|
 | 0 to 1 | Find the due date and the amount to collect for each invoice |
