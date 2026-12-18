@@ -1,12 +1,34 @@
+<!-- house-style -->
+<div align="center">
+
+<a href="https://amitavbiswas.github.io/work/collection-tracker.html"><img src="screenshots/output-1.png" alt="Money due per day and how it was collected" width="100%"></a>
+
 # Collection Tracker with DPD Buckets (MySQL)
+
+<p><b>For each due date, follows the money until it is collected and shows how late it came, in days-past-due buckets.</b></p>
+
+<p><img src="https://img.shields.io/badge/MySQL-8-ffb547?style=flat-square&labelColor=070b1a&logo=mysql&logoColor=white" alt="MySQL 8">
+<img src="https://img.shields.io/badge/SQL-one%20statement%2C%2022%20steps-ffb547?style=flat-square&labelColor=070b1a" alt="SQL one statement, 22 steps">
+<img src="https://img.shields.io/badge/BI-Metabase-ffb547?style=flat-square&labelColor=070b1a&logo=metabase&logoColor=white" alt="BI Metabase"></p>
+
+<p><a href="https://amitavbiswas.github.io/work/collection-tracker.html">Case study</a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#run-it-yourself">Run it yourself</a> &nbsp;·&nbsp; <a href="COLUMNS.md">Columns</a></p>
+
+</div>
+
+---
+
+| At a glance | |
+|---|---|
+| **Query** | one SQL statement, 22 steps |
+| **Output** | 23 columns, one row per due date |
+| **Buckets** | on time, 1-3, 4-6, 7-9, 10+ days late, pending |
+| **Database** | MySQL 8 |
 
 A daily report for an invoice finance business. For each due date it follows the money until it is collected, and shows **how late** it came.
 
 DPD means "days past due": the number of days between the due date and the payment.
 
 One SQL statement, 22 steps, 23 output columns, MySQL 8.
-
-![Money due per day and how it was collected](screenshots/output-1.png)
 
 ## The business problem
 
@@ -87,11 +109,9 @@ The screenshots show the live report for 5 to 13 December 2026, in taka. The rep
 **Collected against due, still pending, and cash received each day**
 
 ![Total collected, still pending and cash received](screenshots/output-2.png)
-
 **Overdue balance, and the early and on-time split behind 0 DPD**
 
 ![Overdue balance and early or on-time split](screenshots/output-3.png)
-
 How to read it:
 
 - **Recent days always look worse.** 12 December has had only one day for late payments to arrive, so its pending share will still fall.
@@ -134,6 +154,12 @@ My [loan collection tracker](https://github.com/amitavbiswas/loan-collection-tra
 
 Table and column names are generalised. This repository holds no raw production data. The screenshots show daily totals from the live report.
 
-## Author
+---
 
-Amitav Biswas, Senior Data & BI Analyst
+<div align="center">
+
+<b>Amitav Biswas</b> · Senior Data &amp; BI Analyst · Dhaka, Bangladesh
+
+<a href="https://amitavbiswas.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="https://amitavbiswas.github.io/work/collection-tracker.html">Case study</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/amitavbiswas">More projects</a>
+
+</div>
